@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "silos",
+    "signals",
+    "regulations"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.6-payments-regulatory-pilot"
+    },
+    "silos": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9
+    },
+    "signals": {
+      "type": "array",
+      "minItems": 48,
+      "maxItems": 48
+    },
+    "regulations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1
+    }
+  }
+}
